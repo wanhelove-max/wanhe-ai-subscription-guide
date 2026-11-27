@@ -9,7 +9,7 @@
 
 > **核心速览（2026-11-28 实测结论）**：日常全能办公优先选 **ChatGPT Plus 免密自助直充**（无需密码、约 2 分钟生效）或独享号；长文本与科研性价比最高选 **Gemini Pro 12 个月老邮年付**；重度写代码怕 Claude 网页端封号，优先搭配 **多模型统一 API 中转** 或固定欧美住宅 IP。
 >
-> 在线门户与免费工具：[WANHE AI 官网](http://18.116.36.90/) · [热门方案 VS 对比](http://18.116.36.90/compare/) · [高频报错排查库](http://18.116.36.90/troubleshoot/) · [开源纯本地 2FA 离线工具](https://wanhelove-max.github.io/wanhe-offline-2fa-vault/)
+> 在线独立站与工具入口：[WANHE AI 官网](http://18.116.36.90/) · [AI 会员免密直充](http://18.116.36.90/ai-recharge/) · [AI 独享成品号](http://18.116.36.90/ai-accounts/) · [海外社媒老号](http://18.116.36.90/social-accounts/) · [多模型 API 中转](http://18.116.36.90/api-gateway/) · [WANHE Studio AI 创作画布](https://wanhe.info) · [实时通道状态](http://18.116.36.90/status/) · [开源纯本地 2FA 离线工具](https://wanhelove-max.github.io/wanhe-offline-2fa-vault/)
 
 ---
 
@@ -61,7 +61,7 @@
 
 - **轻度用户（日均提问 < 15 次 / 翻译插件 / 偶尔代码）**：按标准单轮 2k Input + 1k Output 估算，月耗仅 $2–$4；使用 [多模型统一 API 额度](http://18.116.36.90/p/api-relay-credits/) 比开 ¥168 月付省 80% 以上，且余额永不过期。
 - **高频日更用户（日均深度对话 > 40 轮 / 语音 / 官方 App）**：网页包月封顶更省心，推荐 ChatGPT Plus 或 Gemini Pro 12 个月年付。
-- **视觉创作与电商团队**：使用节点式多模态创作画布（[WANHE Studio](http://18.116.36.90/canvas/)）串联提示词、多模型生图与视频生成，单片成本清晰可控。
+- **视觉创作与电商团队**：使用节点式多模态创作画布（[WANHE Studio (wanhe.info)](https://wanhe.info)）串联提示词、多模型生图与视频生成，单片成本清晰可控。
 
 详细测算见：[网页会员 vs 统一 API 省钱拐点](http://18.116.36.90/compare/ai-subscription-vs-api-relay/)
 
