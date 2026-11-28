@@ -11,4 +11,4 @@
 
 ## 阶段三：平稳接管（72 小时后）
 - 在设备连续稳定登录满 3 天且无异常弹窗后，再分步修改登录密码并把 2FA 密钥备份至本地密码管理器（如 Bitwarden / 1Password）。
-- 完整排查文档：[WANHE AI 首登锁号排查中心](http://18.116.36.90/troubleshoot/social-account-locked-first-login/)。
+- 完整排查文档：[WANHE AI 首登锁号排查中心](https://ai.wanhe.info/troubleshoot/social-account-locked-first-login/)。

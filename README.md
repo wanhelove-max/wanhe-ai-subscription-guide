@@ -5,11 +5,11 @@
 [![Tool](https://img.shields.io/badge/开源工具-Offline%202FA%20Vault-0284c7.svg)](https://wanhelove-max.github.io/wanhe-offline-2fa-vault/)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-由 **[WANHE AI](http://18.116.36.90/)** 团队维护的开源实操参考手册，面向国内个人创作者、程序员与出海团队，系统整理 **ChatGPT Plus/Pro、Claude Pro/Max、Gemini Pro 年付、Cursor、SuperGrok 开通路径、Stripe 拒付排查、海外社媒 72 小时养号 SOP 与 API 省钱拐点测算**。
+由 **[WANHE AI](https://ai.wanhe.info/)** 团队维护的开源实操参考手册，面向国内个人创作者、程序员与出海团队，系统整理 **ChatGPT Plus/Pro、Claude Pro/Max、Gemini Pro 年付、Cursor、SuperGrok 开通路径、Stripe 拒付排查、海外社媒 72 小时养号 SOP 与 API 省钱拐点测算**。
 
 > **核心速览（2026-11-28 实测结论）**：日常全能办公优先选 **ChatGPT Plus 免密自助直充**（无需密码、约 2 分钟生效）或独享号；长文本与科研性价比最高选 **Gemini Pro 12 个月老邮年付**；重度写代码怕 Claude 网页端封号，优先搭配 **多模型统一 API 中转** 或固定欧美住宅 IP。
 >
-> 在线独立站与工具入口：[WANHE AI 官网](http://18.116.36.90/) · [AI 会员免密直充](http://18.116.36.90/ai-recharge/) · [AI 独享成品号](http://18.116.36.90/ai-accounts/) · [海外社媒老号](http://18.116.36.90/social-accounts/) · [多模型 API 中转](http://18.116.36.90/api-gateway/) · [WANHE Studio AI 创作画布](https://wanhe.info) · [实时通道状态](http://18.116.36.90/status/) · [开源纯本地 2FA 离线工具](https://wanhelove-max.github.io/wanhe-offline-2fa-vault/)
+> 在线独立站与工具入口：[WANHE AI 官网](https://ai.wanhe.info/) · [AI 会员免密直充](https://ai.wanhe.info/ai-recharge/) · [AI 独享成品号](https://ai.wanhe.info/ai-accounts/) · [海外社媒老号](https://ai.wanhe.info/social-accounts/) · [多模型 API 中转](https://ai.wanhe.info/api-gateway/) · [WANHE Studio AI 创作画布](https://wanhe.info) · [实时通道状态](https://ai.wanhe.info/status/) · [开源纯本地 2FA 离线工具](https://wanhelove-max.github.io/wanhe-offline-2fa-vault/)
 
 ---
 
@@ -35,7 +35,7 @@
 | **Cursor Pro** | 全栈 AI IDE 编程 | $20/月 | 独享成品号 / 官方代充 | 中 | 避免多人共享车位触发限速 |
 | **多模型统一 API** | Cherry Studio / 翻译插件 / 自动化 | 按 Token | 国内直连额度（永不过期） | **极低** | 预算有限或轻中度按量使用首选 |
 
-完整横向数据表见：[ChatGPT Plus vs Claude Pro](http://18.116.36.90/compare/chatgpt-plus-vs-claude-pro/) · [ChatGPT 月付 vs Gemini 年付](http://18.116.36.90/compare/chatgpt-plus-vs-gemini-pro/)
+完整横向数据表见：[ChatGPT Plus vs Claude Pro](https://ai.wanhe.info/compare/chatgpt-plus-vs-claude-pro/) · [ChatGPT 月付 vs Gemini 年付](https://ai.wanhe.info/compare/chatgpt-plus-vs-gemini-pro/)
 
 ---
 
@@ -53,17 +53,17 @@
 2. 避免使用 **Outlook / Hotmail** 邮箱注册 OpenAI 主账号；
 3. 下单前确认是否标注了清晰的质保条款，拒绝无售后低价黑卡拼车。
 
-延伸阅读：[docs/chatgpt-plus-guide.md](docs/chatgpt-plus-guide.md) | [直充 vs 虚拟卡 vs 礼品卡在线对比](http://18.116.36.90/compare/ai-recharge-vs-virtual-card/)
+延伸阅读：[docs/chatgpt-plus-guide.md](docs/chatgpt-plus-guide.md) | [直充 vs 虚拟卡 vs 礼品卡在线对比](https://ai.wanhe.info/compare/ai-recharge-vs-virtual-card/)
 
 ---
 
 ## 三、网页会员 vs 统一 API 中转省钱拐点测算
 
-- **轻度用户（日均提问 < 15 次 / 翻译插件 / 偶尔代码）**：按标准单轮 2k Input + 1k Output 估算，月耗仅 $2–$4；使用 [多模型统一 API 额度](http://18.116.36.90/p/api-relay-credits/) 比开 ¥168 月付省 80% 以上，且余额永不过期。
+- **轻度用户（日均提问 < 15 次 / 翻译插件 / 偶尔代码）**：按标准单轮 2k Input + 1k Output 估算，月耗仅 $2–$4；使用 [多模型统一 API 额度](https://ai.wanhe.info/p/api-relay-credits/) 比开 ¥168 月付省 80% 以上，且余额永不过期。
 - **高频日更用户（日均深度对话 > 40 轮 / 语音 / 官方 App）**：网页包月封顶更省心，推荐 ChatGPT Plus 或 Gemini Pro 12 个月年付。
 - **视觉创作与电商团队**：使用节点式多模态创作画布（[WANHE Studio (wanhe.info)](https://wanhe.info)）串联提示词、多模型生图与视频生成，单片成本清晰可控。
 
-详细测算见：[网页会员 vs 统一 API 省钱拐点](http://18.116.36.90/compare/ai-subscription-vs-api-relay/)
+详细测算见：[网页会员 vs 统一 API 省钱拐点](https://ai.wanhe.info/compare/ai-subscription-vs-api-relay/)
 
 ---
 
@@ -71,12 +71,12 @@
 
 | 报错特征 | 最常见根因 | 快速排查入口 |
 | :--- | :--- | :--- |
-| `Your card has been declined` | 共享机房 IP 评分高 / 卡 BIN 风控 / 账单邮编不匹配 | [Stripe 拒付排查](http://18.116.36.90/troubleshoot/stripe-card-declined/) |
-| `We ran into an issue while signing you in` | 代理分流导致鉴权票据跨区 / 浏览器 Cookie 冲突 | [ChatGPT 登录异常](http://18.116.36.90/troubleshoot/chatgpt-sign-in-issue/) |
-| `Your account has been disabled` | Anthropic 联合审查共享 IP + 异常虚拟卡 + 新注册冷号 | [Claude 封号排查与替代](http://18.116.36.90/troubleshoot/claude-account-disabled/) |
-| `Phone number already linked` / 不支持虚拟号 | 使用 VoIP 虚拟号段（如 GV）或接码号已达绑定上限 | [OpenAI / Codex 接码排查](http://18.116.36.90/troubleshoot/openai-phone-verification-failed/) |
-| `Account locked` / 首登即异常 | 首登 5 分钟内秒改密改资料、多号同指纹环境串号 | [社媒 72h 养号防封](http://18.116.36.90/troubleshoot/social-account-locked-first-login/) |
-| `Invalid authentication code` (2FA) | 本机时钟偏差 > 30 秒 / 密钥混入空格或分隔符 | [2FA 验证码无效排查](http://18.116.36.90/troubleshoot/totp-2fa-code-invalid/) |
+| `Your card has been declined` | 共享机房 IP 评分高 / 卡 BIN 风控 / 账单邮编不匹配 | [Stripe 拒付排查](https://ai.wanhe.info/troubleshoot/stripe-card-declined/) |
+| `We ran into an issue while signing you in` | 代理分流导致鉴权票据跨区 / 浏览器 Cookie 冲突 | [ChatGPT 登录异常](https://ai.wanhe.info/troubleshoot/chatgpt-sign-in-issue/) |
+| `Your account has been disabled` | Anthropic 联合审查共享 IP + 异常虚拟卡 + 新注册冷号 | [Claude 封号排查与替代](https://ai.wanhe.info/troubleshoot/claude-account-disabled/) |
+| `Phone number already linked` / 不支持虚拟号 | 使用 VoIP 虚拟号段（如 GV）或接码号已达绑定上限 | [OpenAI / Codex 接码排查](https://ai.wanhe.info/troubleshoot/openai-phone-verification-failed/) |
+| `Account locked` / 首登即异常 | 首登 5 分钟内秒改密改资料、多号同指纹环境串号 | [社媒 72h 养号防封](https://ai.wanhe.info/troubleshoot/social-account-locked-first-login/) |
+| `Invalid authentication code` (2FA) | 本机时钟偏差 > 30 秒 / 密钥混入空格或分隔符 | [2FA 验证码无效排查](https://ai.wanhe.info/troubleshoot/totp-2fa-code-invalid/) |
 
 详细排错手册见：[docs/troubleshooting.md](docs/troubleshooting.md)
 

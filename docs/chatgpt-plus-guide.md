@@ -12,4 +12,4 @@ OpenAI 使用 Stripe 结算体系，对发卡行所在国家、代理 IP 信誉�
 ## 3. 购前核对清单
 - 个人号直充前，必须确认账号当前为 **Free** 状态（无生效中订阅、无未结清账单）。
 - 尽量使用 Gmail / iCloud 等主流海外邮箱，避免 Outlook / Hotmail 收信延迟或验证异常。
-- 更多详细规格与实时报价请参考：[WANHE AI ChatGPT Plus / Pro 专题页](http://18.116.36.90/p/chatgpt-plus-pro/)。
+- 更多详细规格与实时报价请参考：[WANHE AI ChatGPT Plus / Pro 专题页](https://ai.wanhe.info/p/chatgpt-plus-pro/)。
